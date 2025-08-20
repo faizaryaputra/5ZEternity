@@ -1,0 +1,32 @@
+# Laravel & PHP
+/vendor
+/node_modules
+/.env
+/.env.*
+/.env.backup
+/.phpunit.result.cache
+/.phpunit.cache
+/storage/*.key
+/storage/framework/*
+/storage/logs/*
+/bootstrap/cache/*
+
+# Laravel build/public
+/public/storage
+/public/hot
+/public/build
+
+# IDE & editor
+/.idea
+/.vscode
+/.fleet
+
+# Homestead & auth
+Homestead.yaml
+Homestead.json
+auth.json
+
+# NPM/Yarn logs
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
